@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="badge">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <radialGradient id="sky" cx="62%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="42%" stop-color="#ffd54f"/>
+      <stop offset="82%" stop-color="#f59816"/>
+      <stop offset="100%" stop-color="#d46308"/>
+    </radialGradient>
+    <linearGradient id="rimGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4b8"/>
+      <stop offset="50%" stop-color="#f2b22e"/>
+      <stop offset="100%" stop-color="#a85510"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="56%" cy="32%" r="64%">
+      <stop offset="0%" stop-color="#3a465c"/>
+      <stop offset="48%" stop-color="#19202d"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </radialGradient>
+    <linearGradient id="earGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#354257"/>
+      <stop offset="42%" stop-color="#161c28"/>
+      <stop offset="100%" stop-color="#0a0d14"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6bd"/>
+      <stop offset="32%" stop-color="#f7be38"/>
+      <stop offset="70%" stop-color="#b86411"/>
+      <stop offset="100%" stop-color="#ffd966"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#e8ffff"/>
+      <stop offset="38%" stop-color="#5ae0ff"/>
+      <stop offset="78%" stop-color="#127eb0"/>
+      <stop offset="100%" stop-color="#083a5c"/>
+    </radialGradient>
+    <linearGradient id="scarfTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b42"/>
+      <stop offset="45%" stop-color="#e5281b"/>
+      <stop offset="100%" stop-color="#9e1010"/>
+    </linearGradient>
+    <linearGradient id="scarfLow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d41f17"/>
+      <stop offset="100%" stop-color="#7c0a0d"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe169"/>
+      <stop offset="55%" stop-color="#f29b13"/>
+      <stop offset="100%" stop-color="#bd5308"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer crest drop frame -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#3a1b09"/>
+
+  <g clip-path="url(#badge)">
+    <!-- Sunburst golden racing backdrop -->
+    <rect x="6" y="6" width="116" height="116" fill="url(#sky)"/>
+    <g fill="#fff6cc" opacity="0.26">
+      <polygon points="74,64 6,6 34,6"/>
+      <polygon points="74,64 68,6 98,6"/>
+      <polygon points="74,64 122,16 122,46"/>
+      <polygon points="74,64 122,74 122,102"/>
+      <polygon points="74,64 6,62 6,86"/>
+    </g>
+
+    <!-- Bottom navy-and-checker motorsport base strip -->
+    <path d="M6 94 Q66 84 122 95 L122 122 L6 122 Z" fill="#0d314d"/>
+    <!-- Subtle checkered racing bar across lower horizon -->
+    <g opacity="0.92">
+      <rect x="10" y="96" width="10" height="8" fill="#fff4d2"/>
+      <rect x="30" y="94" width="10" height="8" fill="#fff4d2"/>
+      <rect x="50" y="93" width="10" height="8" fill="#fff4d2"/>
+      <rect x="20" y="104" width="10" height="8" fill="#fff4d2"/>
+      <rect x="40" y="102" width="10" height="8" fill="#fff4d2"/>
+    </g>
+
+    <!-- Far swept bunny ear -->
+    <path d="M61 45 C50 24 38 11 26 11 C19 11 19 20 26 29 C34 39 45 46 54 51 Z"
+          fill="url(#earGrad)" stroke="#070a10" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M27 15 C36 16 47 28 55 43" fill="none" stroke="#5c6c87" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Near windswept bunny ear -->
+    <path d="M56 54 C39 39 20 28 12 32 C6 35 10 46 23 53 C34 59 45 63 54 64 Z"
+          fill="url(#earGrad)" stroke="#070a10" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M14 36 C25 36 39 44 50 53" fill="none" stroke="#667894" stroke-width="2.8" stroke-linecap="round" opacity="0.75"/>
+    <path d="M21 46 C31 51 41 55 49 57" fill="none" stroke="#3c2633" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Lower scarf tail fluttering behind -->
+    <path d="M56 89 C42 93 26 98 13 94 L19 102 L12 108 C28 112 45 106 60 100 Z"
+          fill="url(#scarfLow)" stroke="#4c0c09" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Golden vintage #7 car cowling shoulder on lower right -->
+    <path d="M55 95 C72 87 104 88 124 98 L124 124 L46 124 C47 110 50 100 55 95 Z"
+          fill="url(#hood)" stroke="#3e1d0b" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M56 105 C76 98 102 100 124 109" fill="none" stroke="#e42c1c" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M58 100 C78 94 102 95 122 103" fill="none" stroke="#fff3b8" stroke-width="2.4" stroke-linecap="round" opacity="0.78"/>
+
+    <!-- Nim's expressive rounded head & racing silhouette -->
+    <path d="M51 54 C52 38 68 31 84 36 C96 40 101 49 104 59 C108 64 108 72 101 76 C96 86 84 92 68 91 C54 90 48 79 49 67 Z"
+          fill="url(#fur)" stroke="#070a10" stroke-width="3.4" stroke-linejoin="round"/>
+    <!-- Subtle warm bounce highlight under cheek -->
+    <path d="M72 86 C83 87 93 83 98 76" fill="none" stroke="#5b3f33" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Far brass goggle rim peeking over right brow -->
+    <ellipse cx="97" cy="45" rx="9" ry="11.5" transform="rotate(-14 97 45)"
+             fill="url(#brass)" stroke="#3b1b08" stroke-width="3.2"/>
+    <ellipse cx="98.5" cy="45" rx="5.2" ry="7.8" transform="rotate(-14 98.5 45)"
+             fill="url(#lens)" stroke="#1b2b3a" stroke-width="1.6"/>
+    <path d="M96 40 L100 38" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- Leather goggle strap hugging forehead -->
+    <path d="M47 59 C52 54 57 52 63 51" fill="none" stroke="#3b1b08" stroke-width="10.5" stroke-linecap="round"/>
+    <path d="M48 59 C53 54 58 52 63 51" fill="none" stroke="#85451b" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- Prominent near brass aviator goggle -->
+    <g transform="rotate(-12 75 46)">
+      <ellipse cx="75" cy="46" rx="17" ry="14.5" fill="url(#brass)" stroke="#3b1b08" stroke-width="3.4"/>
+      <ellipse cx="75" cy="46" rx="11.8" ry="9.8" fill="url(#lens)" stroke="#1a2f42" stroke-width="2"/>
+      <!-- Crisp diagonal specular shine on goggle glass -->
+      <path d="M67 42 L76 37" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.92"/>
+      <circle cx="81" cy="42" r="1.9" fill="#ffffff" opacity="0.88"/>
+      <!-- Top brass glint -->
+      <path d="M66 35 Q75 31 84 35" fill="none" stroke="#fff9d6" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+    </g>
+
+    <!-- Expressive eager eye -->
+    <ellipse cx="89" cy="65.5" rx="8.4" ry="9.6" fill="#fffaf0" stroke="#0b0f17" stroke-width="2.2"/>
+    <ellipse cx="91.5" cy="66.2" rx="4.7" ry="5.8" fill="#101522"/>
+    <circle cx="93" cy="63.3" r="2.2" fill="#ffffff"/>
+    <circle cx="89.5" cy="68.5" r="1.1" fill="#ffffff" opacity="0.8"/>
+
+    <!-- Glossy nose tip & confident racing smile -->
+    <ellipse cx="103.5" cy="66.5" rx="2.8" ry="2.2" fill="#4f5f7a"/>
+    <path d="M90 77.5 Q96 80 101 75.5" fill="none" stroke="#5e6d87" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Billowing foreground crimson racing scarf -->
+    <path d="M47 79 C55 86 73 89 87 84 C91 83 94 87 91 91 C78 98 58 98 46 92 C33 97 19 94 9 85 L17 82 L11 75 C23 80 36 81 47 79 Z"
+          fill="url(#scarfTop)" stroke="#4c0c09" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Sunlit crimson scarf crease highlights -->
+    <path d="M18 82 C31 86 44 86 55 88" fill="none" stroke="#ff956e" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+    <path d="M55 87 C67 90 78 90 87 87" fill="none" stroke="#ff865c" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+    <!-- Scarf knot fold -->
+    <ellipse cx="54" cy="88" rx="6.5" ry="5.2" fill="#d92318" stroke="#4c0c09" stroke-width="2.4"/>
+  </g>
+
+  <!-- Crisp metallic inner rim + dark outer crest bevel -->
+  <rect x="6.5" y="6.5" width="115" height="115" rx="25.5" fill="none" stroke="url(#rimGold)" stroke-width="3.6"/>
+  <rect x="4.5" y="4.5" width="119" height="119" rx="27.5" fill="none" stroke="#3a1b09" stroke-width="3.6"/>
+</svg>

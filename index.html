@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#092d48" />
+    <title>Racing Bunny</title>
+    <link rel="canonical" href="https://racingbunny.com/" />
+    <meta property="og:site_name" content="racingbunny.com" />
+    <meta property="og:title" content="Racing Bunny" />
+    <meta property="og:url" content="https://racingbunny.com/" />
+    <meta name="description" content="Build a car for Nim and race across ice, caves and lava. Play 25 tracks and Endless mode on racingbunny.com." />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="art/lagoon.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="preload"
+      href="art/lilita-one-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <main id="game">
+      <canvas id="scene" aria-label="Nim’s seaside workshop and race circuit"></canvas>
+      <section id="ui"></section>
+      <div id="toast" role="status"></div>
+    </main>
+    <section id="rotate" hidden role="status" aria-live="polite">
+      <div>
+        <svg
+          viewBox="0 0 124 90"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <g class="handset">
+            <rect x="44" y="12" width="36" height="66" rx="7" fill="#ffb51e" />
+            <rect x="49" y="17" width="26" height="49" rx="3" fill="#125772" stroke-width="2" />
+            <path d="m52 35 13-14m-12 25 18-19" stroke="#84dedf" stroke-width="3" />
+            <circle cx="62" cy="72" r="2" fill="currentColor" stroke="none" />
+          </g>
+          <path
+            d="M88 8q18 5 21 24m-11-6 11 7 6-12M36 82q-18-5-21-24m11 6-11-7-6 12"
+            stroke="#bd481d"
+            stroke-width="5"
+          />
+        </svg>
+        <h1>Rotate your device</h1>
+      </div>
+    </section>
+    <section id="splash" aria-label="Loading Racing Bunny">
+      <img class="cover" alt="" fetchpriority="high" />
+      <svg class="gulls" viewBox="0 0 202 86" fill="currentColor" aria-hidden="true">
+        <path d="M75 26Q91 13 107 35Q123 18 143 30Q119 25 106 42Q92 20 75 26Z" />
+        <path d="M2 62Q14 50 26 59Q33 49 48 53Q33 54 26 64Q14 54 2 62Z" />
+        <path d="M144 70Q155 64 163 73Q175 65 185 70Q172 69 163 77Q153 68 144 70Z" />
+        <path d="M157 1Q169 2 173 10Q185 4 197 11Q181 8 172 15Q165 4 157 1Z" />
+      </svg>
+      <div class="load-panel" role="status">
+        <div class="load-head">
+          <span id="load-text">Loading Racing Bunny</span>
+          <strong id="percent"></strong>
+        </div>
+        <div
+          class="meter"
+          role="progressbar"
+          aria-label="Loading"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <span></span>
+        </div>
+        <button id="load-retry" class="gold" hidden>Try again</button>
+      </div>
+    </section>
+    <script type="module" src="game.mjs"></script>
+  </body>
+</html>
